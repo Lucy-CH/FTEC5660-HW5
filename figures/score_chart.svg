@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="820" height="420" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Title -->
+  <text x="410" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Accuracy Progression Across Rounds (public_desk)</text>
+  <text x="410" y="53" text-anchor="middle" font-size="12" fill="#64748b">From history.csv (check &amp; learn) and results.csv (held-out test.json: 98/100)</text>
+
+  <!-- Plot Area: x from 90 to 760 (width 670), y from 85 to 335 (height 250 -> 40% to 105% = 65% span) -->
+  <!-- y(pct) = 335 - (pct - 40) / 65 * 250 -->
+  <!-- 100% -> 104.23, 98% -> 111.92, 90% -> 142.69, 85% -> 161.92, 81.25% -> 176.35, 81% -> 177.31, 80% -> 181.15, 70% -> 219.62, 60% -> 258.08, 57.5% -> 267.69, 56% -> 273.46, 50% -> 296.54, 40% -> 335 -->
+
+  <!-- Horizontal Gridlines & Y Labels -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="90" y1="104.2" x2="760" y2="104.2"/>
+    <line x1="90" y1="142.7" x2="760" y2="142.7"/>
+    <line x1="90" y1="181.2" x2="760" y2="181.2"/>
+    <line x1="90" y1="219.6" x2="760" y2="219.6"/>
+    <line x1="90" y1="258.1" x2="760" y2="258.1"/>
+    <line x1="90" y1="296.5" x2="760" y2="296.5"/>
+    <line x1="90" y1="335.0" x2="760" y2="335.0"/>
+  </g>
+  <g font-size="11.5" fill="#64748b" text-anchor="end">
+    <text x="80" y="108">100%</text>
+    <text x="80" y="147">90%</text>
+    <text x="80" y="185">80%</text>
+    <text x="80" y="224">70%</text>
+    <text x="80" y="262">60%</text>
+    <text x="80" y="301">50%</text>
+    <text x="80" y="339">40%</text>
+  </g>
+
+  <!-- Axes -->
+  <line x1="90" y1="85" x2="90" y2="335" stroke="#475569" stroke-width="1.5"/>
+  <line x1="90" y1="335" x2="760" y2="335" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- 85% Full-Score Reference Line -->
+  <line x1="90" y1="161.9" x2="760" y2="161.9" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="756" y="156" text-anchor="end" font-size="11" font-weight="600" fill="#d97706">85% Task 1 Full-Score Threshold</text>
+
+  <!-- Vertical separator before Held-out Test -->
+  <line x1="595" y1="85" x2="595" y2="335" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+  <!-- X-axis coordinates: Round 0 = 165, Round 1 = 345, Round 2 = 525, Test = 685 -->
+  <!-- Learn Score Line (dashed slate-indigo) -->
+  <polyline points="165,267.7 345,176.3 525,104.2" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-dasharray="5,4"/>
+
+  <!-- Check Score Line (solid blue) -->
+  <polyline points="165,273.5 345,177.3 525,104.2" fill="none" stroke="#2563eb" stroke-width="3.2"/>
+
+  <!-- Held-out Test Bar -->
+  <rect x="652" y="111.9" width="66" height="223.1" rx="6" fill="#10b981" fill-opacity="0.88" stroke="#059669" stroke-width="1.5"/>
+  <text x="685" y="102" text-anchor="middle" font-size="13.5" font-weight="700" fill="#047857">98.0%</text>
+  <text x="685" y="132" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">98 / 100</text>
+
+  <!-- Learn Points -->
+  <circle cx="165" cy="267.7" r="4.5" fill="#94a3b8" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="345" cy="176.3" r="4.5" fill="#94a3b8" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="525" cy="104.2" r="4.5" fill="#94a3b8" stroke="#ffffff" stroke-width="1.5"/>
+
+  <!-- Check Points -->
+  <circle cx="165" cy="273.5" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="345" cy="177.3" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="525" cy="104.2" r="6.5" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+
+  <!-- Value Annotations -->
+  <text x="165" y="294" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">56.0%</text>
+  <text x="165" y="256" text-anchor="middle" font-size="10.5" fill="#64748b">learn: 57.5%</text>
+
+  <text x="345" y="200" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">81.0% (kept)</text>
+  <text x="345" y="164" text-anchor="middle" font-size="10.5" fill="#64748b">learn: 81.25%</text>
+
+  <text x="525" y="92" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4ed8">100.0% (kept, converged)</text>
+
+  <!-- X-axis Labels -->
+  <g font-size="12" font-weight="600" fill="#334155" text-anchor="middle">
+    <text x="165" y="357">Round 0</text>
+    <text x="165" y="373" font-size="10.5" font-weight="400" fill="#64748b">(Baseline)</text>
+    <text x="345" y="357">Round 1</text>
+    <text x="345" y="373" font-size="10.5" font-weight="400" fill="#64748b">(change + growth)</text>
+    <text x="525" y="357">Round 2</text>
+    <text x="525" y="373" font-size="10.5" font-weight="400" fill="#64748b">(+ share pp)</text>
+    <text x="685" y="357" fill="#065f46">test.json</text>
+    <text x="685" y="373" font-size="10.5" font-weight="400" fill="#047857">(Held-out)</text>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(175, 392)" font-size="11.5" fill="#334155">
+    <line x1="0" y1="6" x2="22" y2="6" stroke="#2563eb" stroke-width="3"/>
+    <circle cx="11" cy="6" r="4" fill="#2563eb"/>
+    <text x="30" y="10">check_score (history.csv)</text>
+
+    <line x1="190" y1="6" x2="212" y2="6" stroke="#94a3b8" stroke-width="2.2" stroke-dasharray="5,3"/>
+    <circle cx="201" cy="6" r="3.5" fill="#94a3b8"/>
+    <text x="220" y="10">learn_score (history.csv)</text>
+
+    <rect x="380" y="0" width="14" height="12" rx="2" fill="#10b981"/>
+    <text x="401" y="10">test.json accuracy (results.csv)</text>
+  </g>
+</svg>

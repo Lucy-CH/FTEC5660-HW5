@@ -1,0 +1,101 @@
+id,question,model_answer,correct_answer,correct
+T001,What was the ratio of Projected benefit obligation to Accumulated benefit obligation in 2019?,1.0803703902325665,1.0804,1
+T002,"What was the ratio of Office equipment and furniture . to Property, plant and equipment, gross in 2019?",0.04481010621403548,0.0448,1
+T003,By how much did Interest income decrease from 2018 to 2019?,89.0,89.0,1
+T004,How did Class B Non-Voting as a share of Total common shares change from 2018 to 2019?,-0.42263675214786467,-0.4226,1
+T005,What was the growth in Operating activities from 2017 to 2019?,27.06436455734531,27.0644,1
+T006,By how much did State and local increase from 2018 to 2019?,27.0,27.0,1
+T007,What was the average Capitalized benefit plans cost over 2018 and 2019?,57.5,57.5,1
+T008,"What was the ratio of Computer equipment to Total property and equipment, net in 2019?",5.0625,5.0625,1
+T009,What was the change in Restricted cash included in other long-term assets from 2018 to 2019?,1.7543859649122806,1.7544,1
+T010,What was the ratio of Non-U.S. DB plans to DC plans in 2019?,0.23365384615384616,0.2337,1
+T011,What was the growth in United States from 2017 to 2019?,21.5660734513367,21.5661,1
+T012,What was the change in Additions for tax positions of prior years from 2018 to 2019?,39.35706878672658,39.3571,1
+T013,What was the change in Professional services from 2017 to 2018?,-5.524182705236065,-5.5242,1
+T014,"What was the ratio of Agricultural, Commercial, and Industrial (ACI) to Public Works in 2019?",2.3862137203166225,2.3862,1
+T015,What was the growth in Retained earnings from 2017 to 2019?,8.188883928054103,8.1889,1
+T016,How did Stock options as a share of Total potentially dilutive common shares outstanding change from 2018 to 2019?,-10.403904433133949,-10.4039,1
+T017,"By how much did Weighted average number of Common Shares outstanding, basic increase from 2018 to 2019?",2699.0,2699.0,1
+T018,How did Contingent rentals as a share of Total rent expense change from 2017 to 2018?,-0.09392510495878845,-0.0939,1
+T019,What was the average 50% of outstanding preferred shares over 2018 and 2019?,2002.0,2002.0,1
+T020,What was the growth in Weighted-average grant date fair value from 2017 to 2019?,-9.94501390217165,-9.945,1
+T021,"How did Software delivery, support and maintenance as a share of Total stock-based compensation expense change from 2017 to 2018?",-1.7421998018854454,-1.7422,1
+T022,What was the change in Americas excluding United States from 2018 to 2019?,-6.240990501767342,-6.241,1
+T023,What was the growth in Amortization of actuarial gains and losses from 2017 to 2019?,-9.606559114781,-9.6066,1
+T024,By how much did Net income decrease from 2018 to 2019?,93149.0,93149.0,1
+T025,What was the change in Actuarial and other loss from 2017 to 2018?,221.05263157894734,221.0526,1
+T026,What was the average Revenues from The Cool Pool Limited (GasLog vessels) over 2018 and 2019?,73753.0,73753.0,1
+T027,What was the ratio of Cash and cash equivalents to Current ratio in 2019?,17215.277777777777,17215.2778,1
+T028,What was the change in Service cost from 2018 to 2019?,-50.0,-50.0,1
+T029,What was the change in Software development costs from 2018 to 2019?,34.94681035269821,34.9468,1
+T030,How did Other prepaid expenses as a share of Total prepaid expenses change from 2018 to 2019?,9.846906590968624,9.8469,1
+T031,What was the change in Net cash provided by operating activities from 2018 to 2019?,42.710936826682754,42.7109,1
+T032,How did Hardware as a share of Total deferred revenues change from 2018 to 2019?,-0.17183743696220777,-0.1718,1
+T033,What was the ratio of Audit fees to Tax fees in 2019?,42.574074074074076,42.5741,1
+T034,By how much did Restricted stock units increase from 2018 to 2019?,611684.0,611684.0,1
+T035,How did Including: Purchased electricity (tonnes) as a share of Total GHG emissions (Scopes 1 and 2) (tonnes) change from 2018 to 2019?,-0.8515449735263969,-0.8515,1
+T036,How did Real estate taxes as a share of Total accrued expenses change from 2018 to 2019?,-4.593818689100823,-4.5938,1
+T037,How did Derivative financial instruments as a share of Total unrecognised temporary differences change from 2018 to 2019?,-7.312055211154444,-7.3121,1
+T038,What was the change in Total current income tax expense from continuing operations from 2017 to 2018?,98.83963796704572,98.8396,1
+T039,What was the change in Debt to support internal clients from 2018 to 2019?,-12.222222222222221,-12.2222,1
+T040,What was the average Fair value changes recognized in cost of revenue over 2017 and 2018?,70086.5,70086.5,1
+T041,What was the growth in Balance at March 31 from 2017 to 2019?,-23.38116847582734,-23.3812,1
+T042,What was the growth in Dilutive effect of stock-based awards from 2017 to 2019?,-3.5514355659175822,-3.5514,1
+T043,"How did Deferred tax assets, net of valuation allowance as a share of Total deferred tax assets change from 2018 to 2019?",12.278339834007346,12.2783,1
+T044,By how much did Semiconductor Test increase from 2018 to 2019?,175.70000000000005,175.7,1
+T045,What was the growth in Adjusted EBITDA from 2017 to 2019?,-4.317512888089348,-4.3175,1
+T046,"What was the growth in Unrecognized tax benefits, end of period from 2017 to 2019?",6.909420403280486,6.9094,1
+T047,By how much did Beginning balance increase from 2018 to 2019?,0.14202158055732966,338.0,0
+T048,What was the average Opening balance over 2018 and 2019?,11126.0,11126.0,1
+T049,How did Finance charge reversal liability as a share of Total assets change from 2016 to 2017?,-2.1832425262202415,-2.1832,1
+T050,By how much did Contract assets increase from 2018 to 2019?,448891.0,448891.0,1
+T051,What was the growth in Short-term debt from 2017 to 2019?,400.0,400.0,1
+T052,What was the growth in Performance share awards from 2017 to 2019?,-25.29126323623716,-25.2913,1
+T053,How did Deferred revenues as a share of Total deferred tax assets change from 2018 to 2019?,-31.98223607044688,-31.9822,1
+T054,What was the growth in Weighted average shares outstanding—basic from 2017 to 2019?,-0.7563211283793003,-0.7563,1
+T055,"How did Engineering and other equipment as a share of Total Property, Plant and Equipment change from 2018 to 2019?",2.536630151515057,2.5366,1
+T056,"How did Other interest expense as a share of Total interest expense, net change from 2018 to 2019?",7.763278934352076,7.7633,1
+T057,"What was the average Purchases, sales, issuance, and settlements over 2018 and 2019?",56.0,56.0,1
+T058,How did Time and bareboat charter revenues as a share of Total shipping revenues change from 2018 to 2019?,15.739740120951563,15.7397,1
+T059,What was the change in Assumed exercise of stock options from 2018 to 2019?,100.0,100.0,1
+T060,What was the change in Including: Diesel (tonnes) from 2018 to 2019?,760.5821545157781,760.5822,1
+T061,What was the average Various guarantees over 2018 and 2019?,419.5,419.5,1
+T062,What was the growth in Depreciation from 2017 to 2019?,-1.9402196411930195,-1.9402,1
+T063,By how much did Performance-based additional units granted decrease from 2018 to 2019?,2439.0,2439.0,1
+T064,What was the change in Total share-based compensation expense from 2018 to 2019?,-40.0,-40.0,1
+T065,How did Other noncurrent assets as a share of Total liabilities and owners' equity change from 2018 to 2019?,-0.6850025813010487,-0.685,1
+T066,What was the growth in Net Cash Provided by Operating Activities from 2017 to 2019?,-16.185959479155564,-16.186,1
+T067,What was the change in Cash flows from operating activities from 2018 to 2019?,-22.3982869379015,-22.3983,1
+T068,What was the growth in Shares used in per share calculation – diluted from 2015 to 2019?,4.476681497790658,4.4767,1
+T069,How did Plus: integration and transformation costs impacting Adjusted EBITDA as a share of Total integration and transformation costs and special items impacting Adjusted EBITDA change from 2018 to 2019?,-8.040500297796305,-8.0405,1
+T070,"How did Land, buildings and improvements as a share of Total property, plant and equipment, net change from 2018 to 2019?",-3.23613751642996,-3.2361,1
+T071,What was the growth in 1st Quarter from 2015 to 2019?,-34.700579427438946,-34.7006,1
+T072,"What was the change in Accounts receivable, net from 2018 to 2019?",54.25772571197738,54.2577,1
+T073,What was the change in Company contributions from 2018 to 2019?,52.75590551181102,52.7559,1
+T074,What was the ratio of Solid Capacitors to Film and Electrolytic in 2019?,3.615667854590803,3.6157,1
+T075,What was the growth in Gross unrecognized tax benefits at end of the year from 2017 to 2019?,16.649529002164254,16.6495,1
+T076,What was the change in Inventories from 2018 to 2019?,-1.1308562197092082,-1.1309,1
+T077,What was the average Under 60 days over 2018 and 2019?,524.5,524.5,1
+T078,By how much did Cash equivalents decrease from 2018 to 2019?,3.6000000000000005,3.6,1
+T079,What was the growth in Adjusted EBITDA from 2017 to 2019?,2.2332326289032256,2.2332,1
+T080,What was the change in Taxation impact on revaluation from 2018 to 2019?,245.23809523809524,245.2381,1
+T081,By how much did Total provision decrease from 2018 to 2019?,11120.0,11120.0,1
+T082,How did Asia Pacific as a share of Total Americas change from 2017 to 2018?,1.3464723122445676,1.3465,1
+T083,By how much did Industrial & Medical increase from 2017 to 2018?,58.29293110672174,68173.0,0
+T084,What was the growth in Unrecognized tax benefit - beginning of period from 2017 to 2019?,15.873052645502007,15.8731,1
+T085,What was the ratio of Net operating loss carryforwards to Capitalized expenses in 2019?,142.07407407407408,142.0741,1
+T086,What was the change in Cloud services and license support expenses from 2018 to 2019?,4.533565823888405,4.5336,1
+T087,What was the growth in Cost of goods sold from 2017 to 2019?,7.661084384791006,7.6611,1
+T088,By how much did Accrued compensation increase from 2018 to 2019?,469.0,469.0,1
+T089,By how much did Net operating cash flows increase from 2018 to 2019?,201171.0,201171.0,1
+T090,What was the change in U.H.R. Schumacher from 2018 to 2019?,4.672897196261682,4.6729,1
+T091,By how much did Accounts receivable increase from 2018 to 2019?,26085.0,26085.0,1
+T092,What was the ratio of Operating income to Income tax expense in 2019?,8.213872832369942,8.2139,1
+T093,What was the average Net cash provided by operating activities over 2017 and 2018?,85.3,85.3,1
+T094,What was the change in Additions from 2018 to 2019?,213.4712717122631,213.4713,1
+T095,What was the average Number of units granted over 2018 and 2019?,63686.0,63686.0,1
+T096,What was the change in Depreciation and amortization expense from 2018 to 2019?,-4.142963856806298,-4.143,1
+T097,What was the change in Changes in valuation allowance from 2017 to 2018?,205.86080586080584,205.8608,1
+T098,"What was the change in Balance of unrecognized tax benefits as of December 31, from 2018 to 2019?",103.50734094616641,103.5073,1
+T099,"What was the change in Cash, cash equivalents and restricted cash shown in the statement of cash flows from 2018 to 2019?",0.8240978655087833,0.8241,1
+T100,How did Drydocking as of January 1 as a share of Total Vessels and Drydocking change from 2018 to 2019?,-4.95504636108053,-4.955,1
